@@ -5,6 +5,7 @@ export default function HomePage() {
     <main className="container h-screen py-16">
       AI Hour
       Commit 2
+      sgo
     </main>
   );
 }
